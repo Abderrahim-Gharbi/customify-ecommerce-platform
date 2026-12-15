@@ -65,7 +65,7 @@ Designed for deployment on Linux servers using Docker and Nginx, providing a str
 **Multisphere IT**
 
 Full Stack Development | Software Architecture
-
+Website: https://multisphere-it.com
 <div align="center">
 
 # Customify
@@ -78,5 +78,3 @@ Full Stack Development | Software Architecture
 ![Customify Preview](docs/images/05.png)
 
 </div>
-
-Website: https://multisphere-it.com
