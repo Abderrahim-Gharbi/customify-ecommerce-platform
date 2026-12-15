@@ -60,14 +60,12 @@ Designed for deployment on Linux servers using Docker and Nginx, providing a str
 - Implement a secure and maintainable REST API.
 - Establish a production-ready deployment architecture.
 
-## Status
-
-Development in progress.
-
 ## Author
 
 **Multisphere IT**
 
 Full Stack Development | Software Architecture
+
+
 
 Website: https://multisphere-it.com
