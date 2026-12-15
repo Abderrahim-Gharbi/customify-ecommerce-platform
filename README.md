@@ -1,5 +1,7 @@
 # Customify – Customizable E-commerce Platform
-
+<p align="center">
+  <img src="docs/images/01.webp" alt="Customizable E-commerce Platform" width="100%">
+</p>
 A modern, responsive, and scalable full-stack e-commerce platform dedicated to selling customizable products, including personalized gifts, clothing, accessories, and more.
 
 Customify allows customers to browse products, personalize their selections, manage their shopping carts, and place orders through an intuitive shopping experience.
@@ -70,11 +72,14 @@ Website: https://multisphere-it.com
 
 # Customify
 ### Customizable E-commerce Platform
-![Customify Preview](docs/images/01.webp)
 ![Customify Preview](docs/images/01.png)
+
 ![Customify Preview](docs/images/02.png)
+
 ![Customify Preview](docs/images/03.png)
+
 ![Customify Preview](docs/images/04.png)
+
 ![Customify Preview](docs/images/05.png)
 
 </div>
